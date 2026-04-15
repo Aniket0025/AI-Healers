@@ -1,0 +1,39 @@
+# 🐍 Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# 🔐 Environment variables (VERY IMPORTANT)
+.env
+
+# 📦 Virtual environment
+venv/
+env/
+
+# 🧠 FAISS vector database (large + generated)
+db/
+*.faiss
+*.pkl
+
+# 📄 Logs
+*.log
+
+# 💻 OS files
+.DS_Store
+Thumbs.db
+
+# 🧪 Jupyter (if used)
+.ipynb_checkpoints/
+
+# 🧰 VS Code / IDE
+.vscode/
+.idea/
+
+# 📦 Build files
+dist/
+build/
+
+# 🔑 Secrets / API keys
+*.key
+*.pem

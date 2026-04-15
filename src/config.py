@@ -1,0 +1,4 @@
+EMBEDDING_MODEL = "BAAI/bge-base-en-v1.5"
+DB_PATH = "db/faiss_index"
+CHUNK_SIZE = 800
+CHUNK_OVERLAP = 100
