@@ -1,0 +1,64 @@
+{
+  "input": {
+    "treatment": "Blood test",
+    "cost": 2000
+  },
+  "tenant_id": "insurer_a",
+  "version": "v1"
+}
+
+
+{
+  "input": {
+    "treatment": "Cosmetic surgery",
+    "cost": 20000
+  },
+  "tenant_id": "insurer_a",
+  "version": "v1"
+}
+
+
+
+{
+  "input": {
+    "treatment": "Burns 40%",
+    "cost": 45000
+  },
+  "tenant_id": "insurer_a",
+  "version": "v1"
+}
+
+
+
+
+{
+  "input": {
+    "treatment": "Heart surgery",
+    "cost": 150000
+  },
+  "tenant_id": "insurer_a",
+  "version": "v1"
+}
+
+
+
+{
+  "input": {
+    "treatment": "Rare neurological disorder treatment",
+    "cost": 80000
+  },
+  "tenant_id": "insurer_a",
+  "version": "v1"
+}
+
+
+
+
+{
+  "input": {
+    "treatment": "Ophjdhfjdferation",
+    "cost": 155050000
+  },
+  "tenant_id": "insurer_a",
+  "version": "v1"
+}
