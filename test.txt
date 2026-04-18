@@ -1,3 +1,6 @@
+uvicorn src.api:app --reload
+
+
 {
   "input": {
     "treatment": "Blood test",
